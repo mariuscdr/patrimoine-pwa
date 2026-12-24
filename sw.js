@@ -7,7 +7,7 @@
 // Correctif : RÉSEAU D'ABORD pour le document HTML (on a donc toujours le dernier index,
 // avec les bons hash d'assets) ; cache pour les assets hashés (immuables) → hors-ligne.
 // Cache versionné + purge des anciens à l'activation ; skipWaiting + claim.
-const CACHE = "patrimoine-v2";
+const CACHE = "patrimoine-v3-84a26c6f";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
