@@ -28,6 +28,9 @@ self.addEventListener("fetch", (e) => {
   // Données / auth Google : réseau direct, jamais de cache.
   if (url.hostname.endsWith("googleapis.com") || url.hostname.endsWith("google.com")) return;
 
+  // Retour de la banque : son adresse porte un code, elle ne se garde pas.
+  if (url.pathname.includes("/retour-banque.")) return;
+
   // Navigations (document HTML) : réseau d'abord → toujours le dernier index ; repli cache hors-ligne.
   if (req.mode === "navigate") {
     e.respondWith(

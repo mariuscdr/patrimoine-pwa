@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- Où la banque renvoie après l'accord. Si Android ne rouvre pas l'application de lui-même, le bouton le fait.
+     Le code de l'adresse ne sert qu'une fois, et seulement avec la clé de l'appareil. Rien n'est envoyé ni gardé ici. -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'">
+  <title>Retour de ta banque</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; padding: 48px 24px; font: 17px/1.5 system-ui, sans-serif; max-width: 30em; }
+    h1 { font-size: 24px; line-height: 1.2; }
+    a { display: inline-block; min-height: 48px; padding: 0 22px; border-radius: 12px; background: #1e2f85; color: #fff; font-weight: 600; line-height: 48px; text-decoration: none; }
+    a[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <h1 id="titre">Ta banque a répondu</h1>
+  <p id="texte">Il reste à revenir dans l'application.</p>
+  <p><a id="retour" hidden>Revenir dans l'application</a></p>
+  <p>Si rien ne se passe, copie l'adresse de cette page et colle-la dans « Ma banque ».</p>
+  <script src="./retour-banque.js"></script>
+</body>
+</html>
